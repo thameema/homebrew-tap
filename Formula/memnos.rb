@@ -1,20 +1,20 @@
 class Memnos < Formula
   desc "Shared memory and live cross-harness coordination for coding agents"
   homepage "https://memnos.net"
-  version "0.3.1"
+  version "0.3.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/thameema/memnos/releases/download/v0.3.1/memnos-darwin-arm64.tar.gz"
-      sha256 "4b2cc95a2d5e0973215796f90bbe2123406484e6bce7f6e20db4b508ce824e09"
+      url "https://github.com/thameema/memnos/releases/download/v0.3.2/memnos-darwin-arm64.tar.gz"
+      sha256 "16c80ed9b9fe0a734b70812f6f7f15a00f8295899ef63d7f15e8c34611e7b8b6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/thameema/memnos/releases/download/v0.3.1/memnos-linux-amd64.tar.gz"
-      sha256 "6993f9b5a896587697cd775245823c40f17f56f756a9fb92519eb396205b2f56"
+      url "https://github.com/thameema/memnos/releases/download/v0.3.2/memnos-linux-amd64.tar.gz"
+      sha256 "21fdc70e00efe2f7a599b372a86931b60204d116ae2df06851ff3613fb18e56c"
     end
   end
 
